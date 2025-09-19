@@ -3,18 +3,18 @@
 🐳 **Public Docker images for the Family Tree Builder application**
 
 This repository contains the pre-built Docker images for the Family Tree Builder project. The source code is maintained in the main repository at
-[novizna-codes/familly-tree](https:github.com/novizna-codes/familly-tree).
+[novizna-codes/family-tree](https:github.com/novizna-codes/family-tree).
 
 ## 📦 Available Images
 
 ### Backend (Laravel API)
 ```bash
-docker pull ghcr.io/novizna-public/familly-tree/backend:latest
+docker pull ghcr.io/novizna-public/family-tree/backend:latest
 ```
 
 ### Frontend (React App)
 ```bash
-docker pull ghcr.io/novizna-public/familly-tree/frontend:latest
+docker pull ghcr.io/novizna-public/family-tree/frontend:latest
 ```
 
 ## 🚀 Quick Start
@@ -44,7 +44,7 @@ services:
 
   # Laravel Backend
   backend:
-    image: ghcr.io/novizna-public/familly-tree/backend:latest
+    image: ghcr.io/novizna-public/family-tree/backend:latest
     container_name: family-tree-backend
     restart: always
     ports:
@@ -66,7 +66,7 @@ services:
 
   # React Frontend
   frontend:
-    image: ghcr.io/novizna-public/familly-tree/frontend:latest
+    image: ghcr.io/novizna-public/family-tree/frontend:latest
     container_name: family-tree-frontend
     restart: always
     ports:
@@ -132,15 +132,15 @@ docker-compose exec backend php artisan db:seed
 
 ```bash
 # Pull specific version
-docker pull ghcr.io/novizna-public/familly-tree/backend:v1.0.0
-docker pull ghcr.io/novizna-public/familly-tree/frontend:v1.0.0
+docker pull ghcr.io/novizna-public/family-tree/backend:v1.0.0
+docker pull ghcr.io/novizna-public/family-tree/frontend:v1.0.0
 
 # Use in docker-compose.yml
 services:
   backend:
-    image: ghcr.io/novizna-public/familly-tree/backend:v1.0.0
+    image: ghcr.io/novizna-public/family-tree/backend:v1.0.0
   frontend:
-    image: ghcr.io/novizna-public/familly-tree/frontend:v1.0.0
+    image: ghcr.io/novizna-public/family-tree/frontend:v1.0.0
 ```
 
 ### Production Deployment
@@ -167,7 +167,7 @@ docker run -d \
   -e DB_USERNAME="your_user" \
   -e DB_PASSWORD="your_password" \
   -e APP_KEY="your_app_key" \
-  ghcr.io/novizna-public/familly-tree/backend:latest
+  ghcr.io/novizna-public/family-tree/backend:latest
 ```
 
 ## 🌟 Features
@@ -182,7 +182,7 @@ docker run -d \
 
 ## 📚 Documentation
 
-- **Source Code**: [novizna-codes/familly-tree](https:github.com/novizna-codes/familly-tree)
+- **Source Code**: [novizna-codes/family-tree](https:github.com/novizna-codes/family-tree)
 - **API Documentation**: Available at `/api/documentation` endpoint
 - **Development Guide**: See main repository README
 
@@ -190,8 +190,8 @@ docker run -d \
 
 For bug reports, feature requests, or support:
 
-1. Check existing [issues](https:github.com/novizna-codes/familly-tree/issues)
-2. Create a new issue in the [main repository](https:github.com/novizna-codes/familly-tree/issues/new)
+1. Check existing [issues](https:github.com/novizna-codes/family-tree/issues)
+2. Create a new issue in the [main repository](https:github.com/novizna-codes/family-tree/issues/new)
 
 ## 🏷️ Available Tags
 
@@ -223,11 +223,11 @@ These images are built with security best practices:
 
 ## 📝 License
 
-This project is licensed under the MIT License - see the [LICENSE](https:github.com/novizna-codes/familly-tree/blob/main/LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](https:github.com/novizna-codes/family-tree/blob/main/LICENSE) file for details.
 
 ## 🤝 Contributing
 
-Contributions are welcome! Please see the [main repository](https:github.com/novizna-codes/familly-tree) for development setup and contribution guidelines.
+Contributions are welcome! Please see the [main repository](https:github.com/novizna-codes/family-tree) for development setup and contribution guidelines.
 
 ---
 
